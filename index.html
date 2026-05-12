@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | Componente do cartão de visualização do produto</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+  <main>
+    <div class="container">
+      <picture>
+        <source media="(min-width: 680px)" srcset="images/image-product-desktop.jpg">
+    
+        <img src="images/image-product-mobile.jpg" alt="Imagem do perfume" class="imagem_perfume">
+      </picture>
+
+      <div class="conteudo">
+
+        <h2>PERFUME</h2>
+
+        <h1>Gabrielle Essence Eau De Parfum</h1>
+
+        <p>Uma interpretação floral, solar e voluptuosa composta por Olivier Polge,
+        Perfumista-Criador da Maison CHANEL.</p>
+
+        <div class="precos">
+          <p class="preco_atual">$149.99</p>
+          <p class="preco_antigo">$169.99</p>
+        </div>
+
+        <a href="#" class="botao_comprar">
+          <i class="fa-solid fa-cart-shopping"></i>
+          Adicionar ao carrinho
+        </a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
